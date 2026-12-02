@@ -1,0 +1,6 @@
+{
+  "name": "MargSuraksha - Road Accident Prediction & Navigation Safety",
+  "description": "Intelligent web-based Road Accident Prediction and Navigation Safety System combining ML risk estimation, live GPS tracking, OpenStreetMap routing, bilingual English & Kannada voice assistance, and hazard verification.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
